@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Стоматология в Москве - лечение зубов, имплантация, протезирование. Запись онлайн, цены от 2 900 ₽, гарантия 5 лет.">
+    <title>Стоматология "Улыбка" — Лечение зубов в Москве</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🦷</span>
+                    <span class="logo__text">Улыбка</span>
+                </a>
+                <nav class="nav">
+                    <a href="services.html" class="nav__link">Услуги</a>
+                    <a href="prices.html" class="nav__link">Цены</a>
+                    <a href="doctors.html" class="nav__link">Врачи</a>
+                    <a href="reviews.html" class="nav__link">Отзывы</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="contacts.html" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__contacts">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary header__btn">Записаться</button>
+                </div>
+                <button class="burger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Здоровая улыбка за <span>1 визит</span></h1>
+                <p class="hero__subtitle">Лечение зубов от 2 900 ₽ • Гарантия 5 лет • 50 000+ пациентов</p>
+                <div class="hero__buttons">
+                    <button class="btn btn--primary btn--lg">Записаться на приём</button>
+                    <button class="btn btn--outline btn--lg">Рассчитать стоимость</button>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">12</span>
+                        <span class="hero__stat-text">лет опыта</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">15 000+</span>
+                        <span class="hero__stat-text">пациентов</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">4.9</span>
+                        <span class="hero__stat-text">рейтинг Яндекс</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="images/hero-doctor.jpg" alt="Врач стоматолог">
+            </div>
+        </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="calculator">
+        <div class="container">
+            <h2 class="section__title">Рассчитайте стоимость лечения</h2>
+            <p class="section__subtitle">Выберите услугу и узнайте цену за 30 секунд</p>
+            
+            <div class="calculator__grid">
+                <button class="calculator__item" data-service="caries">
+                    <span class="calculator__icon">🦷</span>
+                    <span class="calculator__name">Лечение кариеса</span>
+                    <span class="calculator__price">от 2 900 ₽</span>
+                </button>
+                <button class="calculator__item" data-service="implant">
+                    <span class="calculator__icon">🔩</span>
+                    <span class="calculator__name">Имплантация</span>
+                    <span class="calculator__price">от 29 000 ₽</span>
+                </button>
+                <button class="calculator__item" data-service="hygiene">
+                    <span class="calculator__icon">✨</span>
+                    <span class="calculator__name">Профгигиена</span>
+                    <span class="calculator__price">от 4 500 ₽</span>
+                </button>
+                <button class="calculator__item" data-service="braces">
+                    <span class="calculator__icon">😁</span>
+                    <span class="calculator__name">Брекеты</span>
+                    <span class="calculator__price">от 89 000 ₽</span>
+                </button>
+            </div>
+
+            <div class="calculator__result" id="calculatorResult" style="display: none;">
+                <p class="calculator__result-text">Итого: <span id="totalPrice">0</span> ₽</p>
+                <button class="btn btn--primary">Записаться по этой цене</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            
+            <div class="advantages__grid">
+                <div class="advantage">
+                    <div class="advantage__icon">💰</div>
+                    <h3 class="advantage__title">Прозрачные цены</h3>
+                    <p class="advantage__text">Никаких скрытых доплат. Полный прайс-лист на сайте</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">⭐</div>
+                    <h3 class="advantage__title">Гарантия 5 лет</h3>
+                    <p class="advantage__text">Даём гарантию на все виды лечения</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">🏥</div>
+                    <h3 class="advantage__title">Современное оборудование</h3>
+                    <p class="advantage__text">Немецкое и швейцарское оборудование</p>
+                </div>
+                <div class="advantage">
+                    <div class="advantage__icon">📱</div>
+                    <h3 class="advantage__title">Онлайн-запись 24/7</h3>
+                    <p class="advantage__text">Запишитесь в любое время через сайт</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            
+            <div class="services__grid">
+                <a href="services.html" class="service-card">
+                    <img src="images/service-caries.jpg" alt="Лечение кариеса" class="service-card__image">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Лечение кариеса</h3>
+                        <p class="service-card__price">от 2 900 ₽</p>
+                    </div>
+                </a>
+                <a href="services.html" class="service-card">
+                    <img src="images/service-implant.jpg" alt="Имплантация" class="service-card__image">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Имплантация</h3>
+                        <p class="service-card__price">от 29 000 ₽</p>
+                    </div>
+                </a>
+                <a href="services.html" class="service-card">
+                    <img src="images/service-hygiene.jpg" alt="Профгигиена" class="service-card__image">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Профгигиена</h3>
+                        <p class="service-card__price">от 4 500 ₽</p>
+                    </div>
+                </a>
+                <a href="services.html" class="service-card">
+                    <img src="images/service-braces.jpg" alt="Брекеты" class="service-card__image">
+                    <div class="service-card__content">
+                        <h3 class="service-card__title">Брекеты</h3>
+                        <p class="service-card__price">от 89 000 ₽</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="services__more">
+                <a href="services.html" class="btn btn--outline">Все услуги</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="doctors">
+        <div class="container">
+            <h2 class="section__title">Наши врачи</h2>
+            
+            <div class="doctors__slider">
+                <div class="doctor-card">
+                    <img src="images/doctor-1.jpg" alt="Иванова Анна Петровна" class="doctor-card__image">
+                    <h3 class="doctor-card__name">Иванова Анна Петровна</h3>
+                    <p class="doctor-card__specialty">Терапевт-стоматолог</p>
+                    <p class="doctor-card__experience">Стаж 15 лет</p>
+                    <button class="btn btn--outline btn--sm">Записаться</button>
+                </div>
+                <div class="doctor-card">
+                    <img src="images/doctor-2.jpg" alt="Петров Сергей Иванович" class="doctor-card__image">
+                    <h3 class="doctor-card__name">Петров Сергей Иванович</h3>
+                    <p class="doctor-card__specialty">Хирург-имплантолог</p>
+                    <p class="doctor-card__experience">Стаж 20 лет</p>
+                    <button class="btn btn--outline btn--sm">Записаться</button>
+                </div>
+                <div class="doctor-card">
+                    <img src="images/doctor-3.jpg" alt="Сидорова Елена Михайловна" class="doctor-card__image">
+                    <h3 class="doctor-card__name">Сидорова Елена Михайловна</h3>
+                    <p class="doctor-card__specialty">Ортодонт</p>
+                    <p class="doctor-card__experience">Стаж 12 лет</p>
+                    <button class="btn btn--outline btn--sm">Записаться</button>
+                </div>
+            </div>
+
+            <div class="doctors__more">
+                <a href="doctors.html" class="btn btn--outline">Все врачи</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+        <div class="container">
+            <h2 class="section__title">Отзывы пациентов</h2>
+            
+            <div class="reviews__slider">
+                <div class="review-card">
+                    <div class="review-card__header">
+                        <img src="images/review-avatar-1.jpg" alt="Мария" class="review-card__avatar">
+                        <div class="review-card__info">
+                            <h4 class="review-card__name">Мария К.</h4>
+                            <div class="review-card__rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-card__text">"Делала имплантацию. Всё прошло быстро и без боли. Результат превзошёл ожидания!"</p>
+                    <p class="review-card__service">Услуга: Имплантация</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__header">
+                        <img src="images/review-avatar-2.jpg" alt="Алексей" class="review-card__avatar">
+                        <div class="review-card__info">
+                            <h4 class="review-card__name">Алексей П.</h4>
+                            <div class="review-card__rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-card__text">"Веду детей уже 3 года. Очень довольны. Врачи профессиональные и внимательные."</p>
+                    <p class="review-card__service">Услуга: Детская стоматология</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__header">
+                        <img src="images/review-avatar-3.jpg" alt="Ольга" class="review-card__avatar">
+                        <div class="review-card__info">
+                            <h4 class="review-card__name">Ольга С.</h4>
+                            <div class="review-card__rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <p class="review-card__text">"Поставила виниры. Улыбка как у голливудской звезды! Спасибо доктору!"</p>
+                    <p class="review-card__service">Услуга: Виниры</p>
+                </div>
+            </div>
+
+            <div class="reviews__more">
+                <a href="reviews.html" class="btn btn--outline">Все отзывы</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Запишитесь на бесплатную консультацию</h2>
+                <p class="cta__text">Первичный осмотр и консультация врача — бесплатно</p>
+                <form class="cta__form">
+                    <input type="text" placeholder="Ваше имя" class="cta__input" required>
+                    <input type="tel" placeholder="Телефон" class="cta__input" required>
+                    <button type="submit" class="btn btn--primary btn--lg">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="contacts">
+        <div class="container">
+            <h2 class="section__title">Как нас найти</h2>
+            
+            <div class="contacts__grid">
+                <div class="contacts__info">
+                    <div class="contacts__item">
+                        <span class="contacts__icon">📍</span>
+                        <div>
+                            <h4 class="contacts__label">Адрес</h4>
+                            <p class="contacts__value">Москва, ул. Примерная, д. 1</p>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <span class="contacts__icon">📞</span>
+                        <div>
+                            <h4 class="contacts__label">Телефон</h4>
+                            <a href="tel:+74951234567" class="contacts__value">+7 (495) 123-45-67</a>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <span class="contacts__icon">⏰</span>
+                        <div>
+                            <h4 class="contacts__label">Режим работы</h4>
+                            <p class="contacts__value">Пн-Вс: 9:00 - 21:00</p>
+                        </div>
+                    </div>
+                    <div class="contacts__item">
+                        <span class="contacts__icon">🚇</span>
+                        <div>
+                            <h4 class="contacts__label">Метро</h4>
+                            <p class="contacts__value">5 минут пешком от м. Тверская</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contacts__map">
+                    <div id="map" style="width: 100%; height: 400px; background: #e0e0e0;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🦷</span>
+                        <span class="logo__text">Улыбка</span>
+                    </a>
+                    <p class="footer__tagline">Стоматология в Москве</p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <a href="services.html">Услуги</a>
+                    <a href="prices.html">Цены</a>
+                    <a href="doctors.html">Врачи</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Услуги</h4>
+                    <a href="services.html">Лечение кариеса</a>
+                    <a href="services.html">Имплантация</a>
+                    <a href="services.html">Профгигиена</a>
+                    <a href="services.html">Брекеты</a>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>info@ulybka.ru</p>
+                    <p>Москва, ул. Примерная, д. 1</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Стоматология "Улыбка". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

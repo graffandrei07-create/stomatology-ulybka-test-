@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Наши врачи-стоматологи в Москве. Опытные специалисты с высшим образованием и сертификатами.">
+    <title>Врачи — Стоматология "Улыбка"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🦷</span>
+                    <span class="logo__text">Улыбка</span>
+                </a>
+                <nav class="nav">
+                    <a href="services.html" class="nav__link">Услуги</a>
+                    <a href="prices.html" class="nav__link">Цены</a>
+                    <a href="doctors.html" class="nav__link">Врачи</a>
+                    <a href="reviews.html" class="nav__link">Отзывы</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="contacts.html" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__contacts">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary header__btn">Записаться</button>
+                </div>
+                <button class="burger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">Наши врачи</h1>
+            <p class="page-header__subtitle">Профессиональная команда с опытом работы от 10 лет</p>
+        </div>
+    </section>
+
+    <!-- Doctors Filter -->
+    <section class="doctors-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все специалисты</button>
+                <button class="filter-btn" data-filter="therapist">Терапевты</button>
+                <button class="filter-btn" data-filter="surgeon">Хирурги</button>
+                <button class="filter-btn" data-filter="orthodontist">Ортодонты</button>
+                <button class="filter-btn" data-filter="prosthetist">Ортопеды</button>
+                <button class="filter-btn" data-filter="pediatric">Детские стоматологи</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Grid -->
+    <section class="doctors-page">
+        <div class="container">
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card-full" data-specialty="therapist">
+                    <img src="images/doctor-1.jpg" alt="Иванова Анна Петровна" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Иванова Анна Петровна</h3>
+                        <p class="doctor-card-full__specialty">Терапевт-стоматолог</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 15 лет</p>
+                            <p><strong>Образование:</strong> Московский медицинский университет</p>
+                            <p><strong>Сертификаты:</strong> Лечение кариеса, Эндодонтия</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Специализируется на лечении кариеса, пульпита и заболевания десен. Применяет современные методы лечения и микроинвазивные техники.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card-full" data-specialty="surgeon">
+                    <img src="images/doctor-2.jpg" alt="Петров Сергей Иванович" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Петров Сергей Иванович</h3>
+                        <p class="doctor-card-full__specialty">Хирург-имплантолог</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 20 лет</p>
+                            <p><strong>Образование:</strong> РМАПО</p>
+                            <p><strong>Сертификаты:</strong> Имплантология, Костная пластика</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Выполняет сложные хирургические операции: имплантацию, удаление ретинированных зубов, лечение кист. Более 3000 успешно проведенных операций.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card-full" data-specialty="orthodontist">
+                    <img src="images/doctor-3.jpg" alt="Сидорова Елена Михайловна" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Сидорова Елена Михайловна</h3>
+                        <p class="doctor-card-full__specialty">Ортодонт</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 12 лет</p>
+                            <p><strong>Образование:</strong> МГМСУ</p>
+                            <p><strong>Сертификаты:</strong> Брекет-системы, Элайнеры</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Исправляет прикус у детей и взрослых. Работает с различными брекет-системами и элайнерами. Индивидуальный подход к каждому пациенту.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 4 -->
+                <div class="doctor-card-full" data-specialty="prosthetist">
+                    <img src="images/doctor-4.jpg" alt="Козлова Мария Александровна" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Козлова Мария Александровна</h3>
+                        <p class="doctor-card-full__specialty">Ортопед (протезирование)</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 18 лет</p>
+                            <p><strong>Образование:</strong> СПбГМУ</p>
+                            <p><strong>Сертификаты:</strong> Протезирование, Виниры</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Специализируется на протезировании зубов: коронки, мосты, виниры. Владеет техникой CAD/CAM протезирования.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 5 -->
+                <div class="doctor-card-full" data-specialty="pediatric">
+                    <img src="images/doctor-5.jpg" alt="Белова Ольга Николаевна" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Белова Ольга Николаевна</h3>
+                        <p class="doctor-card-full__specialty">Детский стоматолог</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 10 лет</p>
+                            <p><strong>Образование:</strong> РНИМУ</p>
+                            <p><strong>Сертификаты:</strong> Детская стоматология, Лечение под седацией</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Находит подход к каждому ребенку. Лечит зубы без боли и страха. Специализируется на лечении молочных зубов и исправлении прикуса у детей.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+
+                <!-- Doctor 6 -->
+                <div class="doctor-card-full" data-specialty="therapist">
+                    <img src="images/doctor-6.jpg" alt="Новиков Дмитрий Владимирович" class="doctor-card-full__image">
+                    <div class="doctor-card-full__content">
+                        <h3 class="doctor-card-full__name">Новиков Дмитрий Владимирович</h3>
+                        <p class="doctor-card-full__specialty">Терапевт-стоматолог</p>
+                        <div class="doctor-card-full__info">
+                            <p><strong>Стаж:</strong> 14 лет</p>
+                            <p><strong>Образование:</strong> МГМСУ</p>
+                            <p><strong>Сертификаты:</strong> Эндодонтия, Лечение под микроскопом</p>
+                        </div>
+                        <p class="doctor-card-full__desc">Мастер эндодонтического лечения. Работает с дентальным микроскопом. Специализируется на сложных случаях лечения корневых каналов.</p>
+                        <button class="btn btn--primary">Записаться к врачу</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Запишитесь на бесплатную консультацию</h2>
+                <p class="cta__text">Врач осмотрит, поставит диагноз и составит план лечения</p>
+                <form class="cta__form">
+                    <input type="text" placeholder="Ваше имя" class="cta__input" required>
+                    <input type="tel" placeholder="Телефон" class="cta__input" required>
+                    <button type="submit" class="btn btn--primary btn--lg">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🦷</span>
+                        <span class="logo__text">Улыбка</span>
+                    </a>
+                    <p class="footer__tagline">Стоматология в Москве</p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <a href="services.html">Услуги</a>
+                    <a href="prices.html">Цены</a>
+                    <a href="doctors.html">Врачи</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Услуги</h4>
+                    <a href="services.html">Лечение кариеса</a>
+                    <a href="services.html">Имплантация</a>
+                    <a href="services.html">Профгигиена</a>
+                    <a href="services.html">Брекеты</a>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>info@ulybka.ru</p>
+                    <p>Москва, ул. Примерная, д. 1</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Стоматология "Улыбка". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

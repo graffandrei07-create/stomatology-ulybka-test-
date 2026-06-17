@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Цены на стоматологические услуги в Москве. Прайс-лист на лечение зубов, имплантацию, протезирование.">
+    <title>Цены — Стоматология "Улыбка"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🦷</span>
+                    <span class="logo__text">Улыбка</span>
+                </a>
+                <nav class="nav">
+                    <a href="services.html" class="nav__link">Услуги</a>
+                    <a href="prices.html" class="nav__link">Цены</a>
+                    <a href="doctors.html" class="nav__link">Врачи</a>
+                    <a href="reviews.html" class="nav__link">Отзывы</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="contacts.html" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__contacts">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary header__btn">Записаться</button>
+                </div>
+                <button class="burger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">Прайс-лист</h1>
+            <p class="page-header__subtitle">Прозрачные цены без скрытых доплат</p>
+        </div>
+    </section>
+
+    <!-- Prices -->
+    <section class="prices-section">
+        <div class="container">
+            <!-- Tabs -->
+            <div class="prices-tabs">
+                <button class="prices-tab active" data-tab="all">Все услуги</button>
+                <button class="prices-tab" data-tab="treatment">Лечение</button>
+                <button class="prices-tab" data-tab="implant">Имплантация</button>
+                <button class="prices-tab" data-tab="prosthetics">Протезирование</button>
+                <button class="prices-tab" data-tab="orthodontics">Ортодонтия</button>
+                <button class="prices-tab" data-tab="surgery">Хирургия</button>
+                <button class="prices-tab" data-tab="diagnostics">Диагностика</button>
+                <button class="prices-tab" data-tab="prevention">Профилактика</button>
+            </div>
+
+            <!-- Price Table -->
+            <div class="prices-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Услуга</th>
+                            <th>Цена</th>
+                            <th>Срок</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Лечение -->
+                        <tr data-category="treatment">
+                            <td>Лечение кариеса (1 зуб)</td>
+                            <td class="price">от 2 900 ₽</td>
+                            <td>1 визит</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="treatment">
+                            <td>Лечение пульпита</td>
+                            <td class="price">от 4 500 ₽</td>
+                            <td>2-3 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="treatment">
+                            <td>Лечение периодонтита</td>
+                            <td class="price">от 5 500 ₽</td>
+                            <td>3-4 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="treatment">
+                            <td>Лечение десен (1 сегмент)</td>
+                            <td class="price">от 3 000 ₽</td>
+                            <td>Зависит от метода</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Имплантация -->
+                        <tr data-category="implant">
+                            <td>Имплантат Osstem (Корея)</td>
+                            <td class="price">29 000 ₽</td>
+                            <td>3-6 месяцев</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="implant">
+                            <td>Имплантат Straumann (Швейцария)</td>
+                            <td class="price">45 000 ₽</td>
+                            <td>3-6 месяцев</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="implant">
+                            <td>All-on-4 (полная реставрация)</td>
+                            <td class="price">от 190 000 ₽</td>
+                            <td>1-2 дня</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="implant">
+                            <td>All-on-6 (полная реставрация)</td>
+                            <td class="price">от 250 000 ₽</td>
+                            <td>1-2 дня</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Протезирование -->
+                        <tr data-category="prosthetics">
+                            <td>Металлокерамическая коронка</td>
+                            <td class="price">от 12 000 ₽</td>
+                            <td>2 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="prosthetics">
+                            <td>Циркониевая коронка</td>
+                            <td class="price">от 22 000 ₽</td>
+                            <td>2 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="prosthetics">
+                            <td>Виниры (1 шт.)</td>
+                            <td class="price">от 18 000 ₽</td>
+                            <td>2 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="prosthetics">
+                            <td>Съемный протез</td>
+                            <td class="price">от 15 000 ₽</td>
+                            <td>2-3 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Ортодонтия -->
+                        <tr data-category="orthodontics">
+                            <td>Брекеты металлические (1 челюсть)</td>
+                            <td class="price">от 89 000 ₽</td>
+                            <td>12-24 месяца</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="orthodontics">
+                            <td>Брекеты керамические (1 челюсть)</td>
+                            <td class="price">от 120 000 ₽</td>
+                            <td>12-24 месяца</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="orthodontics">
+                            <td>Элайнеры (полный курс)</td>
+                            <td class="price">от 120 000 ₽</td>
+                            <td>6-18 месяцев</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Хирургия -->
+                        <tr data-category="surgery">
+                            <td>Удаление зуба (простое)</td>
+                            <td class="price">от 3 000 ₽</td>
+                            <td>1 визит</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="surgery">
+                            <td>Удаление зуба мудрости</td>
+                            <td class="price">от 5 000 ₽</td>
+                            <td>1 визит</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="surgery">
+                            <td>Лечение кисты (резекция)</td>
+                            <td class="price">от 8 000 ₽</td>
+                            <td>1-2 визита</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Диагностика -->
+                        <tr data-category="diagnostics">
+                            <td>Первичный осмотр</td>
+                            <td class="price free">Бесплатно</td>
+                            <td>15 мин</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="diagnostics">
+                            <td>КТ (компьютерная томография)</td>
+                            <td class="price">от 2 500 ₽</td>
+                            <td>10 мин</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="diagnostics">
+                            <td>Панорамный снимок</td>
+                            <td class="price">от 1 500 ₽</td>
+                            <td>5 мин</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+
+                        <!-- Профилактика -->
+                        <tr data-category="prevention">
+                            <td>Профессиональная чистка</td>
+                            <td class="price">от 4 500 ₽</td>
+                            <td>1 час</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="prevention">
+                            <td>Фторирование зубов</td>
+                            <td class="price">от 1 000 ₽</td>
+                            <td>15 мин</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                        <tr data-category="prevention">
+                            <td>Герметизация фиссур</td>
+                            <td class="price">от 800 ₽</td>
+                            <td>15 мин</td>
+                            <td><button class="btn btn--primary btn--sm">Записаться</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Download PDF -->
+            <div class="prices-download">
+                <p>Скачать полный прайс-лист в PDF</p>
+                <a href="files/price-list.pdf" class="btn btn--outline" download>Скачать PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Нужна точная стоимость лечения?</h2>
+                <p class="cta__text">Запишитесь на бесплатную консультацию — врач составит индивидуальный план и рассчитает точную стоимость</p>
+                <form class="cta__form">
+                    <input type="text" placeholder="Ваше имя" class="cta__input" required>
+                    <input type="tel" placeholder="Телефон" class="cta__input" required>
+                    <button type="submit" class="btn btn--primary btn--lg">Записаться</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🦷</span>
+                        <span class="logo__text">Улыбка</span>
+                    </a>
+                    <p class="footer__tagline">Стоматология в Москве</p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <a href="services.html">Услуги</a>
+                    <a href="prices.html">Цены</a>
+                    <a href="doctors.html">Врачи</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Услуги</h4>
+                    <a href="services.html">Лечение кариеса</a>
+                    <a href="services.html">Имплантация</a>
+                    <a href="services.html">Профгигиена</a>
+                    <a href="services.html">Брекеты</a>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>info@ulybka.ru</p>
+                    <p>Москва, ул. Примерная, д. 1</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Стоматология "Улыбка". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

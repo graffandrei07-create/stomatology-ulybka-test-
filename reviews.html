@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Отзывы пациентов стоматологии "Улыбка" в Москве. Реальные отзывы о лечении зубов.">
+    <title>Отзывы — Стоматология "Улыбка"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">
+                    <span class="logo__icon">🦷</span>
+                    <span class="logo__text">Улыбка</span>
+                </a>
+                <nav class="nav">
+                    <a href="services.html" class="nav__link">Услуги</a>
+                    <a href="prices.html" class="nav__link">Цены</a>
+                    <a href="doctors.html" class="nav__link">Врачи</a>
+                    <a href="reviews.html" class="nav__link">Отзывы</a>
+                    <a href="about.html" class="nav__link">О нас</a>
+                    <a href="contacts.html" class="nav__link">Контакты</a>
+                </nav>
+                <div class="header__contacts">
+                    <a href="tel:+74951234567" class="header__phone">+7 (495) 123-45-67</a>
+                    <button class="btn btn--primary header__btn">Записаться</button>
+                </div>
+                <button class="burger" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-header__title">Отзывы пациентов</h1>
+            <p class="page-header__subtitle">Более 50 000 довольных пациентов</p>
+        </div>
+    </section>
+
+    <!-- Rating Summary -->
+    <section class="rating-summary">
+        <div class="container">
+            <div class="rating-box">
+                <div class="rating-box__score">4.9</div>
+                <div class="rating-box__stars">⭐⭐⭐⭐⭐</div>
+                <div class="rating-box__count">1 247 отзывов</div>
+            </div>
+            <div class="rating-platforms">
+                <div class="rating-platform">
+                    <img src="images/yandex-logo.svg" alt="Яндекс" class="rating-platform__logo">
+                    <span class="rating-platform__score">4.8</span>
+                    <span class="rating-platform__count">892 отзыва</span>
+                </div>
+                <div class="rating-platform">
+                    <img src="images/prodoctorov-logo.svg" alt="ПроДокторов" class="rating-platform__logo">
+                    <span class="rating-platform__score">4.9</span>
+                    <span class="rating-platform__count">256 отзывов</span>
+                </div>
+                <div class="rating-platform">
+                    <img src="images/google-logo.svg" alt="Google" class="rating-platform__logo">
+                    <span class="rating-platform__score">5.0</span>
+                    <span class="rating-platform__count">99 отзывов</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Filter -->
+    <section class="reviews-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Все отзывы</button>
+                <button class="filter-btn" data-filter="treatment">Лечение зубов</button>
+                <button class="filter-btn" data-filter="implant">Имплантация</button>
+                <button class="filter-btn" data-filter="prosthetics">Протезирование</button>
+                <button class="filter-btn" data-filter="orthodontics">Ортодонтия</button>
+                <button class="filter-btn" data-filter="kids">Детская стоматология</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Grid -->
+    <section class="reviews-page">
+        <div class="container">
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card-full" data-service="implant">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-1.jpg" alt="Мария" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Мария К.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">15 марта 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">Имплантация</p>
+                    <p class="review-card-full__text">Делала имплантацию двух зубов у доктора Петрова. Всё прошло быстро и без боли. Результат превзошёл ожидания! Теперь могу улыбаться без стеснения. Очень благодарна всей команде клиники!</p>
+                    <div class="review-card-full__photos">
+                        <img src="images/review-photo-1.jpg" alt="Фото" class="review-card-full__photo">
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card-full" data-service="kids">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-2.jpg" alt="Алексей" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Алексей П.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">10 марта 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">Детская стоматология</p>
+                    <p class="review-card-full__text">Веду детей уже 3 года. Очень довольны. Врачи профессиональные и внимательные. Дети ходят без страха. Особенно хочу отметить доктора Белову — настоящий детский врач!</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card-full" data-service="prosthetics">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-3.jpg" alt="Ольга" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Ольга С.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">5 марта 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">Виниры</p>
+                    <p class="review-card-full__text">Поставила 8 виниров у доктора Козловой. Улыбка как у голливудской звезды! Работа выполнена на высшем уровне. Врач всё подробно объяснил, помог выбрать подходящий материал.</p>
+                    <div class="review-card-full__photos">
+                        <img src="images/review-photo-2.jpg" alt="До" class="review-card-full__photo">
+                        <img src="images/review-photo-3.jpg" alt="После" class="review-card-full__photo">
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card-full" data-service="treatment">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-4.jpg" alt="Дмитрий" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Дмитрий В.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">28 февраля 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">Лечение кариеса</p>
+                    <p class="review-card-full__text">Лечил кариес у доктора Ивановой. Процедура прошла абсолютно безболезненно. Врач очень аккуратный и внимательный. Цена соответствует качеству. Рекомендую!</p>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card-full" data-service="orthodontics">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-5.jpg" alt="Анна" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Анна М.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">20 февраля 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">Элайнеры</p>
+                    <p class="review-card-full__text">Ношу элайнеры уже 6 месяцев у доктора Сидоровой. Результат потрясающий! Прикус выравнивается, а элайнеры практически незаметны. Очень довольна выбором клиники.</p>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card-full" data-service="implant">
+                    <div class="review-card-full__header">
+                        <img src="images/review-avatar-6.jpg" alt="Сергей" class="review-card-full__avatar">
+                        <div class="review-card-full__info">
+                            <h4 class="review-card-full__name">Сергей Н.</h4>
+                            <div class="review-card-full__rating">⭐⭐⭐⭐⭐</div>
+                            <p class="review-card-full__date">15 февраля 2026</p>
+                        </div>
+                    </div>
+                    <p class="review-card-full__service">All-on-4</p>
+                    <p class="review-card-full__text">Сделал протезирование All-on-4. Операция прошла успешно, восстановление быстрое. Теперь могу нормально жевать и улыбаться. Спасибо доктору Петрову и всей клинике!</p>
+                </div>
+            </div>
+
+            <!-- Video Reviews -->
+            <div class="video-reviews">
+                <h2 class="section__title">Видео-отзывы</h2>
+                <div class="video-reviews__grid">
+                    <div class="video-review">
+                        <img src="images/video-thumb-1.jpg" alt="Видео-отзыв" class="video-review__thumb">
+                        <div class="video-review__play">▶</div>
+                        <p class="video-review__text">Мария делала имплантацию</p>
+                    </div>
+                    <div class="video-review">
+                        <img src="images/video-thumb-2.jpg" alt="Видео-отзыв" class="video-review__thumb">
+                        <div class="video-review__play">▶</div>
+                        <p class="video-review__text">Алексей лечит зубы детям</p>
+                    </div>
+                    <div class="video-review">
+                        <img src="images/video-thumb-3.jpg" alt="Видео-отзыв" class="video-review__thumb">
+                        <div class="video-review__play">▶</div>
+                        <p class="video-review__text">Ольга ставила виниры</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leave Review CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Поделитесь своим опытом</h2>
+                <p class="cta__text">Ваш отзыв поможет другим пациентам сделать правильный выбор</p>
+                <a href="https://yandex.ru/maps" class="btn btn--primary btn--lg" target="_blank">Оставить отзыв на Яндекс</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__logo">
+                    <a href="index.html" class="logo">
+                        <span class="logo__icon">🦷</span>
+                        <span class="logo__text">Улыбка</span>
+                    </a>
+                    <p class="footer__tagline">Стоматология в Москве</p>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Навигация</h4>
+                    <a href="services.html">Услуги</a>
+                    <a href="prices.html">Цены</a>
+                    <a href="doctors.html">Врачи</a>
+                    <a href="reviews.html">Отзывы</a>
+                </div>
+                <div class="footer__nav">
+                    <h4 class="footer__title">Услуги</h4>
+                    <a href="services.html">Лечение кариеса</a>
+                    <a href="services.html">Имплантация</a>
+                    <a href="services.html">Профгигиена</a>
+                    <a href="services.html">Брекеты</a>
+                </div>
+                <div class="footer__contacts">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>info@ulybka.ru</p>
+                    <p>Москва, ул. Примерная, д. 1</p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Стоматология "Улыбка". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

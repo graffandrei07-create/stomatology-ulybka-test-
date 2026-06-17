@@ -1,0 +1,1345 @@
+/* Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #10b981;
+    --text: #1f2937;
+    --text-light: #6b7280;
+    --bg: #ffffff;
+    --bg-gray: #f9fafb;
+    --border: #e5e7eb;
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background: var(--bg);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Typography */
+h1, h2, h3, h4 {
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2.25rem; }
+h3 { font-size: 1.5rem; }
+
+.section__title {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.section__subtitle {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 3rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: var(--transition);
+}
+
+.btn--primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn--primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn--outline {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn--outline:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.btn--lg {
+    padding: 16px 32px;
+    font-size: 1.125rem;
+}
+
+.btn--sm {
+    padding: 8px 16px;
+    font-size: 0.875rem;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.logo__icon {
+    font-size: 2rem;
+}
+
+.nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav__link {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav__link:hover {
+    color: var(--primary);
+}
+
+.header__contacts {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header__phone {
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background: var(--text);
+    border-radius: 2px;
+}
+
+/* Hero */
+.hero {
+    padding: 160px 0 80px;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero__title {
+    margin-bottom: 1.5rem;
+}
+
+.hero__title span {
+    color: var(--primary);
+}
+
+.hero__subtitle {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.hero__buttons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.hero__stats {
+    display: flex;
+    gap: 3rem;
+}
+
+.hero__stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero__stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.hero__stat-text {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+.hero__image img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Calculator */
+.calculator {
+    padding: 80px 0;
+    background: var(--bg-gray);
+}
+
+.calculator__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.calculator__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.calculator__item:hover,
+.calculator__item.active {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+}
+
+.calculator__icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.calculator__name {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.calculator__price {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.calculator__result {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.calculator__result-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Advantages */
+.advantages {
+    padding: 80px 0;
+}
+
+.advantages__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.advantage {
+    text-align: center;
+    padding: 2rem;
+}
+
+.advantage__icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.advantage__title {
+    margin-bottom: 0.5rem;
+}
+
+.advantage__color {
+    color: var(--text-light);
+}
+
+/* Services */
+.services {
+    padding: 80px 0;
+    background: var(--bg-gray);
+}
+
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.service-card {
+    background: white;
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--text);
+    transition: var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.service-card__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card__content {
+    padding: 1.5rem;
+}
+
+.service-card__title {
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-card__price {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.services__more {
+    text-align: center;
+}
+
+/* Doctors */
+.doctors {
+    padding: 80px 0;
+}
+
+.doctors__slider {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.doctor-card {
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+}
+
+.doctor-card__image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.doctor-card__name {
+    font-size: 1.125rem;
+    margin-bottom: 0.25rem;
+}
+
+.doctor-card__specialty {
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+}
+
+.doctor-card__experience {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.doctors__more {
+    text-align: center;
+}
+
+/* Reviews */
+.reviews {
+    padding: 80px 0;
+    background: var(--bg-gray);
+}
+
+.reviews__slider {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.review-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.review-card__header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.review-card__avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-card__name {
+    font-weight: 600;
+}
+
+.review-card__rating {
+    color: #fbbf24;
+}
+
+.review-card__text {
+    font-style: italic;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+}
+
+.review-card__service {
+    font-size: 0.875rem;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.reviews__more {
+    text-align: center;
+}
+
+/* CTA */
+.cta {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: white;
+}
+
+.cta__content {
+    text-align: center;
+}
+
+.cta__title {
+    margin-bottom: 1rem;
+}
+
+.cta__text {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta__form {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cta__input {
+    flex: 1;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.cta .btn--primary {
+    background: white;
+    color: var(--primary);
+}
+
+.cta .btn--primary:hover {
+    background: var(--bg-gray);
+}
+
+/* Contacts */
+.contacts {
+    padding: 80px 0;
+}
+
+.contacts__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.contacts__item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.contacts__icon {
+    font-size: 1.5rem;
+}
+
+.contacts__label {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.contacts__value {
+    color: var(--text-light);
+}
+
+.contacts__map {
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+/* Footer */
+.footer {
+    background: var(--text);
+    color: white;
+    padding: 60px 0 30px;
+}
+
+.footer__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.footer .logo {
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.footer__tagline {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer__title {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer__nav a {
+    display: block;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    margin-bottom: 0.75rem;
+    transition: var(--transition);
+}
+
+.footer__nav a:hover {
+    color: white;
+}
+
+.footer__contacts p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 0.75rem;
+}
+
+.footer__bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Page Header */
+.page-header {
+    padding: 140px 0 60px;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    text-align: center;
+}
+
+.page-header__title {
+    margin-bottom: 1rem;
+}
+
+.page-header__subtitle {
+    color: var(--text-light);
+    font-size: 1.25rem;
+}
+
+/* Services List */
+.services-list {
+    padding: 80px 0;
+}
+
+.services-list__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.service-category {
+    background: white;
+    border-radius: var(--radius);
+    padding: 2rem;
+    box-shadow: var(--shadow);
+}
+
+.service-category__title {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.service-category__list {
+    list-style: none;
+}
+
+.service-category__list li {
+    border-bottom: 1px solid var(--border);
+}
+
+.service-category__list li:last-child {
+    border-bottom: none;
+}
+
+.service-category__list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    text-decoration: none;
+    color: var(--text);
+    transition: var(--transition);
+}
+
+.service-category__list a:hover {
+    color: var(--primary);
+}
+
+.service-name {
+    font-weight: 500;
+}
+
+.service-price {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Prices Section */
+.prices-section {
+    padding: 80px 0;
+}
+
+.prices-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+
+.prices-tab {
+    padding: 10px 20px;
+    border: 2px solid var(--border);
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.prices-tab:hover,
+.prices-tab.active {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: white;
+}
+
+.prices-table {
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.prices-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.prices-table th,
+.prices-table td {
+    padding: 1rem 1.5rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+.prices-table th {
+    background: var(--bg-gray);
+    font-weight: 600;
+}
+
+.prices-table td.price {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.prices-table td.free {
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.prices-table tr:hover {
+    background: var(--bg-gray);
+}
+
+.prices-download {
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+}
+
+.prices-download p {
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+/* Doctors Filter */
+.doctors-filter {
+    padding: 40px 0;
+    background: var(--bg-gray);
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 2px solid var(--border);
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: white;
+}
+
+/* Doctors Page */
+.doctors-page {
+    padding: 80px 0;
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.doctor-card-full {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.doctor-card-full:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-5px);
+}
+
+.doctor-card-full__image {
+    width: 200px;
+    height: 200px;
+    border-radius: var(--radius);
+    object-fit: cover;
+}
+
+.doctor-card-full__name {
+    font-size: 1.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.doctor-card-full__specialty {
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.doctor-card-full__info {
+    margin-bottom: 1rem;
+}
+
+.doctor-card-full__info p {
+    margin-bottom: 0.25rem;
+    font-size: 0.875rem;
+    color: var(--text-light);
+}
+
+.doctor-card-full__desc {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+}
+
+/* Rating Summary */
+.rating-summary {
+    padding: 60px 0;
+    background: var(--bg-gray);
+}
+
+.rating-box {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.rating-box__score {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.rating-box__stars {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.rating-box__count {
+    color: var(--text-light);
+}
+
+.rating-platforms {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.rating-platform {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    background: white;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.rating-platform__logo {
+    height: 30px;
+    margin-bottom: 1rem;
+}
+
+.rating-platform__score {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.rating-platform__count {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+/* Reviews Filter */
+.reviews-filter {
+    padding: 40px 0;
+}
+
+/* Reviews Page */
+.reviews-page {
+    padding: 0 0 80px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.review-card-full {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.review-card-full__header {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.review-card-full__avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.review-card-full__name {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.review-card-full__rating {
+    color: #fbbf24;
+    margin-bottom: 0.25rem;
+}
+
+.review-card-full__date {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+.review-card-full__service {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--bg-gray);
+    border-radius: 20px;
+    font-size: 0.875rem;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.review-card-full__text {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.review-card-full__photos {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.review-card-full__photo {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Video Reviews */
+.video-reviews {
+    margin-top: 4rem;
+}
+
+.video-reviews__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.video-review {
+    position: relative;
+    cursor: pointer;
+}
+
+.video-review__thumb {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.video-review__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--primary);
+    transition: var(--transition);
+}
+
+.video-review:hover .video-review__play {
+    background: var(--primary);
+    color: white;
+}
+
+.video-review__text {
+    margin-top: 1rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 0;
+}
+
+.about-block {
+    margin-bottom: 4rem;
+}
+
+.about-block__title {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.about-block__text {
+    color: var(--text-light);
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+/* Values */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.value-item {
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+}
+
+.value-item__icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.value-item__title {
+    margin-bottom: 0.5rem;
+}
+
+.value-item__text {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+/* Licenses */
+.licenses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.license-item {
+    text-align: center;
+}
+
+.license-item__image {
+    width: 100%;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
+}
+
+.license-item__text {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+/* Equipment */
+.equipment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.equipment-item {
+    text-align: center;
+}
+
+.equipment-item__image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.equipment-item__title {
+    margin-bottom: 0.5rem;
+}
+
+.equipment-item__text {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+/* Guarantees */
+.guarantees-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.guarantee-item {
+    text-align: center;
+    padding: 2rem;
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+}
+
+.guarantee-item__icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.guarantee-item__title {
+    margin-bottom: 0.5rem;
+}
+
+.guarantee-item__text {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+/* Contacts Page */
+.contacts-page {
+    padding: 80px 0;
+}
+
+.contacts-page__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.contact-block {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-block:last-child {
+    border-bottom: none;
+}
+
+.contact-block__title {
+    font-size: 1.125rem;
+    margin-bottom: 0.75rem;
+}
+
+.contact-block__value {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.contact-block__value:hover {
+    text-decoration: underline;
+}
+
+.contact-block__note {
+    color: var(--text-light);
+    font-size: 0.875rem;
+}
+
+.contact-block__text {
+    color: var(--text-light);
+    margin-bottom: 0.25rem;
+}
+
+.contact-block__schedule p {
+    margin-bottom: 0.25rem;
+}
+
+.contacts-page__map {
+    background: var(--bg-gray);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .hero .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero__image {
+        display: none;
+    }
+    
+    .calculator__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .advantages__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .services__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .doctors__slider {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .reviews__slider {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    
+    .nav {
+        display: none;
+    }
+    
+    .nav.active {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 1rem 2rem;
+        box-shadow: var(--shadow-lg);
+        gap: 1rem;
+        z-index: 999;
+    }
+    
+    .burger {
+        display: flex;
+    }
+    
+    .header__contacts {
+        display: none;
+    }
+    
+    .hero {
+        padding: 120px 0 60px;
+    }
+    
+    .hero__buttons {
+        flex-direction: column;
+    }
+    
+    .hero__stats {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    .calculator__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .advantages__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .services__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .doctors__slider {
+        grid-template-columns: 1fr;
+    }
+    
+    .reviews__slider {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta__form {
+        flex-direction: column;
+    }
+    
+    .contacts__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer__grid {
+        grid-template-columns: 1fr;
+    }
+}
